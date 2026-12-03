@@ -1,12 +1,18 @@
 # Kaan Barış Bozkurt
 
-This portfolio brings together four software projects across full-stack development, text analysis, real-time communication, and service monitoring.
+I'm a final-year Computer Engineering student focused on full-stack development. My portfolio covers web applications, text analysis, real-time messaging, and service monitoring.
 
-| Project | What it does | Stack |
+## Projects
+
+| Project | Overview | Stack |
 | --- | --- | --- |
-| [FinTrack](https://github.com/kaanbrs46/fintrack) | Tracks income, expenses, and monthly budgets in Turkish lira | ASP.NET Core, React, PostgreSQL |
-| [SmartCV](https://github.com/kaanbrs46/smartcv) | Compares English and Turkish résumés and job descriptions using TF-IDF and cosine similarity | Python, FastAPI, pypdf |
-| [ConnectHub](https://github.com/kaanbrs46/connecthub) | Provides authenticated chat rooms, real-time delivery, and read receipts | Node.js, SQLite, Server-Sent Events |
-| [UptimeWatch](https://github.com/kaanbrs46/uptimewatch) | Runs scheduled endpoint checks and presents latency history and status alerts | Python, FastAPI, SQLite |
+| [FinTrack](https://github.com/kaanbrs46/fintrack) | Personal finance and monthly budgeting in Turkish lira | C#, ASP.NET Core, React, PostgreSQL |
+| [SmartCV](https://github.com/kaanbrs46/smartcv) | English and Turkish résumé comparison using TF-IDF and cosine similarity | Python, FastAPI, pypdf |
+| [ConnectHub](https://github.com/kaanbrs46/connecthub) | Authenticated chat rooms with real-time delivery and read receipts | Node.js, JavaScript, SQLite, SSE |
+| [UptimeWatch](https://github.com/kaanbrs46/uptimewatch) | Scheduled HTTP checks, latency charts, and in-app status alerts | Python, FastAPI, SQLite |
 
-Each project repository includes local setup instructions, a screenshot, an architecture diagram, and automated checks.
+## Technologies
+
+- **Backend** · Python, FastAPI, C#, .NET, ASP.NET Core, Node.js
+- **Frontend** · JavaScript, React
+- **Data and tooling** · PostgreSQL, SQLite, Docker, GitHub Actions
